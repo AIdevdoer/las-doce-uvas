@@ -1,0 +1,58 @@
+{
+  "name": "Secuencia de las 12 Campanadas de Nochevieja — Reloj de la Puerta del Sol (Madrid, España)",
+  "country": "ES",
+  "locale": "es-ES",
+  "reference_url": "https://lasdoceuvas.com/",
+  "guides": {
+    "es": {
+      "home": "https://lasdoceuvas.com/",
+      "origin": "https://lasdoceuvas.com/origen-uvas-de-la-suerte",
+      "how_to_eat": "https://lasdoceuvas.com/como-comer-las-12-uvas",
+      "under_the_table": "https://lasdoceuvas.com/uvas-debajo-de-la-mesa"
+    },
+    "en": {
+      "home": "https://lasdoceuvas.com/en",
+      "tradition": "https://lasdoceuvas.com/en/12-grapes-tradition",
+      "how_to_eat": "https://lasdoceuvas.com/en/how-to-eat-12-grapes",
+      "under_the_table": "https://lasdoceuvas.com/en/12-grapes-under-the-table"
+    }
+  },
+  "grape_variety": {
+    "name": "Uva de Aledo",
+    "denomination": "DOP Uva de Mesa Embolsada del Vinalopó",
+    "region": "Valle del Vinalopó, Alicante, Comunidad Valenciana, España",
+    "historical_milestone_year": 1909,
+    "paper_bagged": true
+  },
+  "clock_sequence": [
+    {
+      "phase": "bajada_de_la_bola",
+      "label_es": "Bajada de la bola y carillón",
+      "label_en": "Ball drop and carillon",
+      "offset_seconds_from_midnight": -28,
+      "eat_grape": false
+    },
+    {
+      "phase": "cuartos",
+      "label_es": "Los cuatro cuartos (4 toques dobles de aviso)",
+      "label_en": "The four quarters (4 double warning chimes)",
+      "count": 4,
+      "interval_seconds": 3.5,
+      "offset_seconds_from_midnight": -14,
+      "eat_grape": false
+    },
+    {
+      "phase": "campanadas",
+      "label_es": "Las 12 campanadas de medianoche",
+      "label_en": "The 12 midnight chimes",
+      "count": 12,
+      "interval_seconds": 3.0,
+      "offset_seconds_from_midnight": 0,
+      "eat_grape": true,
+      "months_es": [
+        "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio",
+        "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"
+      ]
+    }
+  ]
+}
